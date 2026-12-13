@@ -46,8 +46,8 @@ La prima volta Android chiede di consentire a Todeight di installare app: serve 
 
 Ogni release riporta nelle note la riga `sha256: …`. Per controllarla:
 
-- Windows (PowerShell): `Get-FileHash .\Todeight-v6.apk -Algorithm SHA256`
-- Linux / macOS: `sha256sum Todeight-v6.apk`
+- Windows (PowerShell): `Get-FileHash .\Todeight-v7.apk -Algorithm SHA256`
+- Linux / macOS: `sha256sum Todeight-v7.apk`
 
 ## Permessi e perché servono
 
@@ -76,6 +76,10 @@ Il backup automatico di Android è disattivato: usa **Impostazioni › Backup** 
 - **Il widget con sfondo trasparente non sfoca lo sfondo giusto**: da Android 13 l'app non può leggere lo sfondo; scegli l'immagine in **Impostazioni › Grafica Widget › Sfondo**.
 
 ## Versioni
+
+### 1.6.0 (v7)
+- Il repository si chiama ora **Todeight** (prima `todeight-releases`).
+- **Chi ha la 1.5.0 o precedenti** deve installare la 1.6.0 a mano una volta (scarica l'APK da [Releases](../../releases/latest) e aprilo): i dati restano. Da qui in poi gli aggiornamenti tornano automatici.
 
 ### 1.5.0 (v6)
 - Nuova pagina **Stili**: 5 look pronti (Classico, Vetro, Minimal, AMOLED, Dinamico) che impostano app e widget con un tocco.
